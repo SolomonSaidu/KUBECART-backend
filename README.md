@@ -173,10 +173,10 @@ Unpaid orders are cancelled after `INVENTORY_RESERVATION_MINUTES` (default 15). 
 
 The worker is safe to run on multiple API instances and stops during graceful shutdown.
 
-## Security
+## Security:
 
 `CORS_ORIGIN` is a comma-separated allowlist. Admin cookie authentication requires an `x-csrf-token` header for state-changing requests. JSON bodies are limited to 10 KB, rate limits apply per route group, and production errors do not expose stack traces. See `docs/RELEASE_READINESS.md` for deployment, backup/restore, and release checklist details.
 
-## Scope
+## Scope:
 
 Backend only; no frontend. Paystack is the only payment provider for the MVP. Product image metadata, Supabase Storage binary uploads, Brevo order-processing emails, and automatic unpaid-order expiry are supported. Read `GEMINI.md` and `gemini-rules.md` before implementation.
