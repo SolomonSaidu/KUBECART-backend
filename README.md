@@ -125,7 +125,7 @@ Health endpoints:
 - `GET /api/v1/health` - liveness
 - `GET /api/v1/health/ready` - PostgreSQL readiness (returns `503` when unavailable)
 
-## Product image uploads
+## Product image uploads:
 
 Administrators upload images with the protected multipart endpoint:
 
