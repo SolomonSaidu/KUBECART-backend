@@ -58,7 +58,7 @@ Order-processing emails are optional. Configure all three values to enable deliv
 If any of these values is missing, the API still starts but the email outbox worker is disabled
 and no order-processing emails are sent.
 
-## Database
+## Database:
 
 1. Start PostgreSQL.
 2. Create a dedicated local development database and least-privilege user.
