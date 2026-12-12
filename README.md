@@ -145,7 +145,7 @@ POST /api/v1/admin/products/:productId/image
 Apply the additive `ProductImage.storagePath` migration before using uploads against a database.
 Do not apply migrations to production without the normal review and rollout process.
 
-## Transactional order emails
+## Transactional order emails:
 
 When an administrator moves a paid order without manual review to `PROCESSING`, the API enqueues an order-processing email in the same database transaction. The email includes the order reference, item snapshots, totals, and a tracking link to `FRONTEND_URL`.
 
@@ -159,7 +159,7 @@ Delivery is handled by a database-backed outbox worker:
 
 Email is disabled safely when `BREVO_API_KEY`, `EMAIL_FROM`, or `FRONTEND_URL` is missing. The outbox and order marker require additive migrations.
 
-## Automatic unpaid-order expiration
+## Automatic unpaid-order expiration:
 
 Unpaid orders are cancelled after `INVENTORY_RESERVATION_MINUTES` (default 15). The expiration worker runs every 60 seconds and processes up to 50 due orders per tick.
 
