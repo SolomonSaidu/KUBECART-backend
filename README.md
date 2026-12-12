@@ -24,7 +24,7 @@ npx prisma init
 
 Check `npx prisma --version` and follow setup instructions for that exact Prisma version. Prisma's configuration and PostgreSQL client setup vary by major version. Add a required PostgreSQL driver/adapter only after confirming the selected version needs it.
 
-## Configure environment
+## Configure environment:
 
 Copy `env.example` to `.env` and update local values:
 
