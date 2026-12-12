@@ -2,7 +2,7 @@
 
 Backend-only REST API for Kubecart. Built with Node.js, Express, JavaScript ES modules, PostgreSQL, Prisma, Paystack, Brevo transactional email, and Supabase Storage.
 
-## Requirements
+## Requirements:
 
 - Supported Node.js LTS release
 - npm
